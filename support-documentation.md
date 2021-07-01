@@ -1,0 +1,1 @@
+[[How to manually reset a raspberry pi running g-dash]]
