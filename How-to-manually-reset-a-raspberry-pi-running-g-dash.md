@@ -13,6 +13,7 @@ If you see messages like:
 Then it is busy doing the right thing, just let it keep going and periodically check the log to make sure its still progressing. 
 
 Otherwise if it is not progressing and/or keeps restarting the process:
+* Stop the tail-command with Ctrl-C and so that you return to the Raspbian prompt before continuing with the next steps
 * `mkdir tmp_for_upgrade`
 * `cd tmp_for_upgrade`
 * `wget https://github.com/Gulden/gulden-official/releases/download/v2.4.0/bootstrap.dat.xz`
