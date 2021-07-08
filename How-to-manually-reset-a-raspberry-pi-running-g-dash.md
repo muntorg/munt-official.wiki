@@ -40,12 +40,13 @@ Periodically monitor to make sure it keeps going and doesn't e.g. restart the pr
 Most common error is:
 `Out of memory. Terminating.`
 
-Add 2gb of swap space to stop this:
+Add 2GB of swap space to stop this:
 ```
 sudo dd if=/dev/zero of=/var/tmpswap bs=1M count=2048
 sudo mkswap /var/tmpswap
-sudo swaponn /var/tmpswap
+sudo swapon /var/tmpswap
 ```
+This will add 2GB of swap untill the next time the machine is rebooted. 
 
 Otherwise e.g. your sd card may be failing or similar. Look at what the error message is in the log and bring it to one of the official support channels for further advice.
 
